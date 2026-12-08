@@ -40,7 +40,7 @@ On the other side of the row of lockers, a door slammed. Sullivan and Brask had 
 
 "You want to give the money back?" Brask slammed his locker. "Didn't think so."
 
-Sullivan sneered. "The Madame's man said six o'clock. We show up, we get the rest. Forget we ever saw an `RA` canner in PD jacket."
+Sullivan sneered. "The Madame's man said six o'clock. We show up, we get the rest. Forget we ever saw an `RA` canner in a PD jacket."
 
 "And the girl?"
 
@@ -100,7 +100,7 @@ Sullivan and Brask got out of their car.
 
 The Minder didn't shake their hands. He held something out.
 
-"Dirty cops." Harlan said, watching Sullivan take it and put it inside his jacket. Brask looked at the black glass of the rear window the whole time as though he were waiting for it to open.
+"Dirty cops," Harlan said, watching Sullivan take it and put it inside his jacket. Brask looked at the black glass of the rear window the whole time as though he were waiting for it to open.
 
 It didn't open.
 

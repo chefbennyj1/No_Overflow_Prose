@@ -119,7 +119,7 @@ The girl's branch split. For one frame, a second branch opened.
 
 Vigil forced herself downward at an increased velocity. 
 
-"No!" The sound wretched out of her into the open air.
+"No!" The sound wrenched out of her into the open air.
 
 The girl hit the ground. 
 
@@ -219,6 +219,6 @@ Above them, Parity righted herself in the freezing air. She didn't drop. She did
 
 Vigil traced the trajectory back to its source.
 
-Standing steadfast in the frosted of the plaza, his trench coat whipped by the wind, Detective Victor Graves lowered his smoking magnetic-rail revolver.
+Standing steadfast in the frost of the plaza, his trench coat whipped by the wind, Detective Victor Graves lowered his smoking magnetic-rail revolver.
 
 For the first time in her existence, Vigil did not know what happened next.

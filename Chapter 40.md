@@ -6,7 +6,7 @@ Below the broken plaza, the light changed.
 
 The white ring around the black sphere pulled inward, folding back on itself as the roar from the gorge dropped an octave. Loose stone along the crater wall stopped sliding down and lifted into the air.
 
-Rin lunged forward and grabbed Imani by the shoulder of her coat, while Harper caught her other arm. Together they dragged her backward. Beside them, Iris scrambled to her feet, running with them toward the row of plaza statues.
+Rin lunged forward and grabbed Imani by the shoulder, while Harper caught her other arm. Together they dragged her backward. Beside them, Iris scrambled to her feet, running with them toward the row of plaza statues.
 
 Behind their heels, the granite floor gave way.
 
@@ -44,7 +44,7 @@ Iris came up on Imani's other side, her broken glasses in her hand. She wasn't l
 
 "It needed something to go back in," she said. "I knew that in the ambulance. I didn't say it."
 
-Imani stood closest to the drop, the sleeve of her white coat still dark with Razumovsky's blood. At her side, the black fingers of her prosthetic hand flexed and released, the small servos clicking in the quiet.
+Imani stood closest to the drop, the sleeve of her hospital gown still dark with Razumovsky's blood. At her side, the black fingers of her prosthetic hand flexed and released, the small servos clicking in the quiet.
 
 "Four weeks," Imani said. Her voice was flat, barely carrying over the hiss of the ruptured mains below. "We spent four weeks in that room trying to shut her down. And Yakov..." She trailed off, her eyes fixed on the twisted girders where the lab had been. "Until the end, he told me she was only an equation balancing itself."
 

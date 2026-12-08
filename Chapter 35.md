@@ -47,7 +47,7 @@ She looked at him over the top of her wire-rimmed glasses.
 
 "Erin Adler?" The Madame laughed. "I knew that little street rat lifted more than my access keys." She cleared her throat. "If what's in that lab got out, then it will need a new owner."
 
-The Madame hadn't seen the blinding power of the synthetics' eyes like he had. She had no idea what she was messing with.  
+The Madame hadn't seen the blinding power of the synthetic's eyes like he had. She had no idea what she was messing with.  
 
 "Why bring us?" Victor asked.
 

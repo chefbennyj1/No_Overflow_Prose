@@ -7,7 +7,7 @@ He stopped at the front desk and picked up the chained stylus. The last line in 
 
 The nurse behind the desk looked up at him, chewing a wad of gum with her mouth open. 
 
-"Frank Harlan, for Arthur Graves." Harlan said.
+"Frank Harlan, for Arthur Graves," Harlan said.
 
 
 She looked past his shoulder, down the empty corridor.
@@ -30,14 +30,14 @@ Jackie had the boxes stacked by the front door at home. He had told her he had o
 
 Harlan straightened his tie.
 
-"Hello Arthur." Harlan announced, knocking on the door while pushing it open.
+"Hello, Arthur," Harlan announced, knocking on the door while pushing it open.
 
 The room was smaller than the hallway had let him picture. An old man sat in a patched corduroy armchair, his white hair parted to the side, his eyes going from the cracked window to the doorway and back.
 
 
 "Close it," Arthur whispered. His fingers gripped the armrests. "You gotta keep an eye—" He pointed a trembling finger at the window. "There is an expectation here. The Madame don't just trust anyone, ya know."
 
-Harlan had seen the Madame lying in the snow on the plaza, her neck twisted to far. He closed the door.
+Harlan had seen the Madame lying in the snow on the plaza, her neck twisted too far. He closed the door.
 
 "Mr. Graves," he said. "My name's Frank. I'm a friend of Victor's."
 
@@ -57,7 +57,7 @@ Harlan stood with his back against the door. He had held Victor on the frost, in
 
 "He's got a lot of work, Mr. Graves." Harlan let a grin slide across his lips.
 
-"He's got a father he can't look at." Arthur said, not missing a beat. "That's all right. I gave him cause." He raised his eyes to Harlan. "He comin' today?"
+"He's got a father he can't look at," Arthur said, not missing a beat. "That's all right. I gave him cause." He raised his eyes to Harlan. "He comin' today?"
 
 "Not today."
 

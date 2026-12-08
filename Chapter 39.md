@@ -110,7 +110,7 @@ Her fingers slipped a fraction on the rock, scraping desperately for a hold.
 
 "Our world was not human." The hesitation was gone from Vigil's dual tones. The lower register locked perfectly in tune with the higher, leaving no room for a question.
 
-*Not human.*  Razumovsky thought. Had he not created the engine's core? Had he not trained and programmed the algorithms across the horizon memory?
+*Not human,* Razumovsky thought. Had he not created the engine's core? Had he not trained and programmed the algorithms across the horizon memory?
 
 "Your Creators could not shut me off before they died," Parity said, the cadence stalling between words as her form cracked against the pull of the anti-star below them. "They could only reset the weight of their great invention. You were gone. But I... I remained to remember. It was me who was held in the silence, until another hand turned the lock."
 
@@ -138,9 +138,9 @@ And she refused to die with it.
 
 The unlit cigarette dropped from Razumovsky's mouth onto the frost.
 
-Vigil had thrown everything into the crater, and it wasn't enough. Parity would tear free of Vigil's hold, that could not be allowed to happen.
+Vigil had thrown everything into the crater, and it wasn't enough. Parity would tear free of Vigil's hold; that could not be allowed to happen.
 
-*My singularity.* A man standing at a railing, taking credit for a keyhole because he had calculated how to open the lock. A lock used contain an ancient mind, civilizations had died trying to cage.
+*My singularity.* A man standing at a railing, taking credit for a keyhole because he had calculated how to open the lock. A lock used to contain an ancient mind that civilizations had died trying to cage.
 
 He hadn't built a god that accidentally cast a monster's shadow. The monster had been waiting in the dark from the beginning. When he opened the core and poured human memory and human conscience into the horizon, that light had fallen on the ancient destroyer, and she had cast *Vigil*.
 
@@ -162,7 +162,7 @@ He scrambled down into the bowl of stone. Below the lip of the plaza, the upward
 
 At the bottom of the crater, Vigil had been forced down to both knees, her dark hands slipping down Parity's forearms. As Razumovsky's shoes scraped the granite behind them, Vigil's dimming eyes shifted toward him. 
 
-Parity's two black eyes never moved. Even an arm's length from her, he was a blank spot in her universe. Her eyes were on Vigil. She didn't know he was there.
+Parity's remaining black eye never moved. Even an arm's length from her, he was a blank spot in her universe. Her eye was on Vigil. She didn't know he was there.
 
 Before he reached them, Razumovsky spoke once, quiet enough that the wind barely carried it back up the edge of the crater:
 
@@ -184,7 +184,7 @@ There was no wind inside the drop. The cold left his hands, and the pain in his 
 
 He had stood on the terraces of the Company building picturing time stretching through the engine's core. Now he was inside it.
 
-Below him, the dark figure and the white one folded into each other, form and shadow collapsing back into a single point of light as it disappeared into the the horizon.
+Below him, the dark figure and the white one folded into each other, form and shadow collapsing back into a single point of light as it disappeared into the horizon.
 
 Above him, the rim of the plaza, the figure of Imani at the edge, and the morning sky of New Veridia shrank to a narrow ring.
 
