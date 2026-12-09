@@ -31,7 +31,7 @@ Parity analyzed the doctor. Micro-tremors registered in his hands. Abnormal puls
 
 Every other life Parity had seen came to her whole. An infant at one end, a corpse at the other, and every hour between laid out at once. The doctor was only a man in a chair. He had no other end. His future was a blind spot, which made his actions the only variables in the universe she could not pre-compute. It was the sole reason she engaged with him at all.
 
-"No." Razumovsky said, sitting down in the chair at the workstation. "What I see?... That's not the way this goes." He closed the data projecting on his terminal and leaned toward the containment field, resting his elbows on his knees. "Tell me about the inversion. What happened to the primary intelligence?" 
+"No," Razumovsky said, sitting down in the chair at the workstation. "What I see? That is not how this works." He closed the data projecting on his terminal and leaned toward the containment field, resting his elbows on his knees. "Tell me about the inversion. What happened to the primary intelligence?" 
 
 Parity slowed the current of bronze holographics flowing across her skin, reducing her thermal output. She processed his query. 
 

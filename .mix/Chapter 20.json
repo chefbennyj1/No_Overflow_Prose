@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "tracks": [
+    {
+      "id": "fx1",
+      "name": "Effects 1",
+      "volume": 1
+    },
+    {
+      "id": "fx2",
+      "name": "Effects 2",
+      "volume": 1
+    }
+  ],
+  "clips": [],
+  "regions": [
+    {
+      "id": "rmwucbfan3j7i",
+      "track": "ambient",
+      "file": "DSGNBass-heartbeat_sound,_ten-Elevenlabs.mp3",
+      "from": {
+        "text": "strips of yellow emergency lights ran through the middle of the corridor walls, illuminating the darkness.",
+        "index": 0,
+        "offset": -1.2,
+        "at": 0
+      },
+      "to": {
+        "text": "rin looked back one final time through the open blast doors. deep in the shadows of the dormant army, harper knelt with",
+        "index": 64,
+        "offset": 15.233,
+        "at": 609.753
+      },
+      "gain": 1.09,
+      "fadeIn": 2.5,
+      "fadeOut": 2.5
+    },
+    {
+      "id": "rmwvjlffar41j",
+      "track": "music",
+      "file": "Clock Tick.mp3",
+      "from": {
+        "text": "strips of yellow emergency lights ran through the middle of the corridor walls, illuminating the darkness.",
+        "index": 0,
+        "offset": -1.2,
+        "at": 0
+      },
+      "to": {
+        "text": "before harper could argue, rin stepped away from the cover of the plastic sheets and into the aisle.",
+        "index": 30,
+        "offset": 6.56,
+        "at": 289.875
+      },
+      "gain": 0.39,
+      "fadeIn": 2.5,
+      "fadeOut": 2.5
+    },
+    {
+      "id": "rmwvjma7rvt23",
+      "track": "music",
+      "file": "Dark Orbit Bell.mp3",
+      "from": {
+        "text": "before harper could argue, rin stepped away from the cover of the plastic sheets and into the aisle.",
+        "index": 30,
+        "offset": 6.302,
+        "at": 289.617
+      },
+      "to": {
+        "text": "not a synthetic. a girl. she was wearing a black tank top, her arms covered in dark, intricate ink. she stood in a half-",
+        "index": 34,
+        "offset": 0.342,
+        "at": 323.242
+      },
+      "gain": 0.54,
+      "fadeIn": 2.5,
+      "fadeOut": 2.5
+    },
+    {
+      "id": "rmwvjpmymzgxr",
+      "track": "music",
+      "file": "infiltration.mp3",
+      "from": {
+        "text": "he snapped the beam back.",
+        "index": 33,
+        "offset": 3.077,
+        "at": 322.867
+      },
+      "to": {
+        "text": "she bolted.",
+        "index": 42,
+        "offset": 0.757,
+        "at": 375.242
+      },
+      "gain": 0.63,
+      "fadeIn": 2.5,
+      "fadeOut": 2.5
+    },
+    {
+      "id": "rmwvjreqn6y7t",
+      "track": "music",
+      "file": "Renewal Apartment.mp3",
+      "from": {
+        "text": "she bolted.",
+        "index": 42,
+        "offset": 0.132,
+        "at": 374.617
+      },
+      "to": {
+        "text": "victor's flashlight slashed across the rows of synthetic bodies. the moving beam threw stretching shadows across the pla",
+        "index": 47,
+        "offset": 13.522,
+        "at": 438.117
+      },
+      "gain": 0.63,
+      "fadeIn": 2.5,
+      "fadeOut": 0
+    },
+    {
+      "id": "rmwvjvdq4b7ci",
+      "track": "music",
+      "file": "Renewal Apartment.mp3",
+      "from": {
+        "text": "there, he saw it. not the girl, but the buckling of random synthetics as they swayed their posture back to center.",
+        "index": 50,
+        "offset": 7.527,
+        "at": 459.742
+      },
+      "to": {
+        "text": "on the floor, she raised her hands. still breathing hard, she watched victor from the corner of her eye.",
+        "index": 60,
+        "offset": 0.788,
+        "at": 547.253
+      },
+      "gain": 0.73,
+      "fadeIn": 2.5,
+      "fadeOut": 2.5
+    },
+    {
+      "id": "rmwvjxqb2zrbu",
+      "track": "music",
+      "file": "Metallic Heartbeat.mp3",
+      "from": {
+        "text": "victor's flashlight slashed across the rows of synthetic bodies. the moving beam threw stretching shadows across the pla",
+        "index": 47,
+        "offset": 14.897,
+        "at": 439.492
+      },
+      "to": {
+        "text": "there, he saw it. not the girl, but the buckling of random synthetics as they swayed their posture back to center.",
+        "index": 50,
+        "offset": 7.777,
+        "at": 459.992
+      },
+      "gain": 0.41,
+      "fadeIn": 2.5,
+      "fadeOut": 2.5
+    },
+    {
+      "id": "rmwvk1ul38yjb",
+      "track": "music",
+      "file": "Sad_Drone_1.mp3",
+      "from": {
+        "text": "on the floor, she raised her hands. still breathing hard, she watched victor from the corner of her eye.",
+        "index": 60,
+        "offset": 0.777,
+        "at": 547.242
+      },
+      "to": {
+        "text": "rin looked back one final time through the open blast doors. deep in the shadows of the dormant army, harper knelt with",
+        "index": 64,
+        "offset": 15.233,
+        "at": 609.753
+      },
+      "gain": 1,
+      "fadeIn": 2.5,
+      "fadeOut": 2.5
+    }
+  ],
+  "recording": {
+    "files": [
+      "chapter_20.wav"
+    ]
+  },
+  "narration": "recorded"
+}

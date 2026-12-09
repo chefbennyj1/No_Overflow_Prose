@@ -83,7 +83,7 @@ The dark returned. The synthetic reached out and grabbed the barrel of the revol
 
 The synthetic's eyes moved from the girl to Harlan, and stopped on Victor. When it spoke, two layered voices spoke at once.
 
-"I see your partner whole. I see the girl whole." It tilted its head. "You, I see only here. You are an obscurity, Detective."
+"I see your partner entire existence, the girl too." It tilted its head. "You, I see only here. You are an obscurity, Detective."
 
 Victor's mouth went dry.
 

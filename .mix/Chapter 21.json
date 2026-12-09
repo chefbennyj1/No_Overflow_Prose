@@ -1,0 +1,253 @@
+{
+  "version": 1,
+  "tracks": [
+    {
+      "id": "fx1",
+      "name": "Effects 1",
+      "volume": 1
+    },
+    {
+      "id": "fx2",
+      "name": "Effects 2",
+      "volume": 1
+    }
+  ],
+  "clips": [
+    {
+      "id": "cmwvkpapm94lv",
+      "track": "fx1",
+      "source": "sfx",
+      "file": "BEEPMed-Steady_heart_rate_mo-Elevenlabs.mp3",
+      "anchor": {
+        "text": "beep.",
+        "index": 0,
+        "offset": -0.63,
+        "at": 0.57
+      },
+      "gain": 1,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "seconds": 8.28
+    },
+    {
+      "id": "cmwvkrdb24i27",
+      "track": "fx1",
+      "source": "sfx",
+      "file": "BEEPMed-Steady_heart_rate_mo-Elevenlabs.mp3",
+      "anchor": {
+        "text": "if she listened hard enough, imani marlowe could isolate it from the emptiness that surrounded her.",
+        "index": 3,
+        "offset": 0.055,
+        "at": 9.695
+      },
+      "gain": 1,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "seconds": 8.28
+    },
+    {
+      "id": "cmwvkrgekkbry",
+      "track": "fx1",
+      "source": "sfx",
+      "file": "BEEPMed-Steady_heart_rate_mo-Elevenlabs.mp3",
+      "anchor": {
+        "text": "where was she standing? if she was standing at all. the space around her was—nothingness. \"hello?\" she called out. her v",
+        "index": 5,
+        "offset": 1.175,
+        "at": 18.945
+      },
+      "gain": 1,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "seconds": 8.28
+    },
+    {
+      "id": "cmwvkrk8yaxd8",
+      "track": "fx1",
+      "source": "sfx",
+      "file": "BEEPMed-Steady_heart_rate_mo-Elevenlabs.mp3",
+      "anchor": {
+        "text": "where was she standing? if she was standing at all. the space around her was—nothingness. \"hello?\" she called out. her v",
+        "index": 5,
+        "offset": 10.3,
+        "at": 28.07
+      },
+      "gain": 1,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "seconds": 8.28
+    },
+    {
+      "id": "cmwvkrof06yrf",
+      "track": "fx1",
+      "source": "sfx",
+      "file": "BEEPMed-Steady_heart_rate_mo-Elevenlabs.mp3",
+      "anchor": {
+        "text": "where was she standing? if she was standing at all. the space around her was—nothingness. \"hello?\" she called out. her v",
+        "index": 5,
+        "offset": 12.3,
+        "at": 30.07
+      },
+      "gain": 1,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "seconds": 8.28
+    },
+    {
+      "id": "cmwvkso50a3z7",
+      "track": "fx1",
+      "source": "sfx",
+      "file": "BEEPMed-Steady_heart_rate_mo-Elevenlabs.mp3",
+      "anchor": {
+        "text": "the steady beeping sound suddenly accelerated, matching the frantic pulse she felt running through her veins. sweat brok",
+        "index": 6,
+        "offset": 1.045,
+        "at": 33.82
+      },
+      "gain": 1,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "seconds": 8.28
+    },
+    {
+      "id": "cmwvksr4b9lh8",
+      "track": "fx1",
+      "source": "sfx",
+      "file": "BEEPMed-Steady_heart_rate_mo-Elevenlabs.mp3",
+      "anchor": {
+        "text": "the steady beeping sound suddenly accelerated, matching the frantic pulse she felt running through her veins. sweat brok",
+        "index": 6,
+        "offset": 5.545,
+        "at": 38.32
+      },
+      "gain": 1,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "seconds": 8.28
+    },
+    {
+      "id": "cmwvkue640oe1",
+      "track": "fx1",
+      "source": "sfx",
+      "file": "Distorted_demonic_wh_#1-1794937761951.mp3",
+      "anchor": {
+        "text": "a face emerged from the black. then the entirety of a porcelain-white figure, with deep, mirror-like eyes. the entity ho",
+        "index": 9,
+        "offset": 5.8,
+        "at": 68.695
+      },
+      "gain": 1,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "seconds": 4.16
+    },
+    {
+      "id": "cmwvkuqi2mvui",
+      "track": "fx1",
+      "source": "sfx",
+      "file": "Distorted_demonic_wh_#1-1794937761951.mp3",
+      "anchor": {
+        "text": "tears welled in her eyes. but before she could look away, the darkness in front of her swelled. a single frame of realit",
+        "index": 8,
+        "offset": 4.21,
+        "at": 58.445
+      },
+      "gain": 1,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "seconds": 4.16
+    },
+    {
+      "id": "cmwvkv0its3x6",
+      "track": "fx1",
+      "source": "sfx",
+      "file": "GOREMisc-Distorted_demonic_wh-Elevenlabs.mp3",
+      "anchor": {
+        "text": "a face emerged from the black. then the entirety of a porcelain-white figure, with deep, mirror-like eyes. the entity ho",
+        "index": 9,
+        "offset": 0.8,
+        "at": 63.695
+      },
+      "gain": 1,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "seconds": 4
+    },
+    {
+      "id": "cmwvkvug03seq",
+      "track": "fx1",
+      "source": "sfx",
+      "file": "BEEPMed-Steady_heart_rate_mo-Elevenlabs.mp3",
+      "anchor": {
+        "text": "\"she is to stay alive.\" a deep, modulated voice cut over the first.",
+        "index": 12,
+        "offset": 0.43,
+        "at": 79.07
+      },
+      "gain": 1,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "seconds": 8.28
+    },
+    {
+      "id": "cmwvkvx6n8d5y",
+      "track": "fx1",
+      "source": "sfx",
+      "file": "BEEPMed-Steady_heart_rate_mo-Elevenlabs.mp3",
+      "anchor": {
+        "text": "it was all she could understand before the rhythmic beeping began to slow, stretching out, until it finally faded away e",
+        "index": 13,
+        "offset": 5.215,
+        "at": 88.57
+      },
+      "gain": 1,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "seconds": 8.28
+    },
+    {
+      "id": "cmwvkwpvz9izv",
+      "track": "fx1",
+      "source": "sfx",
+      "file": "BEEPMed-Steady_heart_rate_mo-Elevenlabs.mp3",
+      "anchor": {
+        "text": "beep.",
+        "index": 18,
+        "offset": 2.135,
+        "at": 108.32
+      },
+      "gain": 0.5,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "seconds": 8.28
+    }
+  ],
+  "regions": [
+    {
+      "id": "rmwvkr0kyvwbr",
+      "track": "ambient",
+      "file": "DSGNBass-heartbeat_sound,_ten-Elevenlabs.mp3",
+      "from": {
+        "text": "beep.",
+        "index": 0,
+        "offset": -1.2,
+        "at": 0
+      },
+      "to": {
+        "text": "beep.",
+        "index": 20,
+        "offset": 4.286,
+        "at": 117.196
+      },
+      "gain": 1,
+      "fadeIn": 2.5,
+      "fadeOut": 2.5
+    }
+  ],
+  "recording": {
+    "files": [
+      "chapter_21.wav"
+    ]
+  },
+  "narration": "recorded"
+}

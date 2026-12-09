@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "tracks": [
+    {
+      "id": "fx1",
+      "name": "Effects 1",
+      "volume": 1
+    },
+    {
+      "id": "fx2",
+      "name": "Effects 2",
+      "volume": 1
+    }
+  ],
+  "clips": [],
+  "regions": [
+    {
+      "id": "rmwu4gt58w1k7",
+      "track": "music",
+      "file": "Fractured Time Pulse.mp3",
+      "from": {
+        "text": "imani marlowe stood alone on the primary observation deck. below her, the tall pillars of the newmoscene engine were sub",
+        "index": 0,
+        "offset": -1.2,
+        "at": 0
+      },
+      "to": {
+        "text": "[vigil: doctor imani marlowe. run.]",
+        "index": 16,
+        "offset": 5.85,
+        "at": 157.075
+      },
+      "gain": 0.48,
+      "fadeIn": 2.5,
+      "fadeOut": 2.5
+    }
+  ],
+  "recording": {
+    "files": [
+      "chapter_13.wav"
+    ]
+  },
+  "narration": "recorded"
+}

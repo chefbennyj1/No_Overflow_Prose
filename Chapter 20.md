@@ -1,5 +1,5 @@
 ---
-music: Clock Tick.mp3
+music: none
 ---
 Strips of yellow emergency lights ran through the middle of the corridor walls, illuminating the darkness.
 

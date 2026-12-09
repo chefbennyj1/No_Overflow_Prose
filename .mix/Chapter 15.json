@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "tracks": [
+    {
+      "id": "fx1",
+      "name": "Effects 1",
+      "volume": 1
+    },
+    {
+      "id": "fx2",
+      "name": "Effects 2",
+      "volume": 1
+    }
+  ],
+  "clips": [],
+  "regions": [
+    {
+      "id": "rmwu4r9fhzteq",
+      "track": "music",
+      "file": "Clock Tick.mp3",
+      "from": {
+        "text": "the stench of standing water filled the tunnel. flickering incandescent bulbs cast long, jaundiced shadows against the c",
+        "index": 0,
+        "offset": -1.2,
+        "at": 0
+      },
+      "to": {
+        "text": "she looked down at the sbc in her hand. \"it didn't send us down here for data,\" rin said. she looked back up at the slee",
+        "index": 21,
+        "offset": 15.065,
+        "at": 217.775
+      },
+      "gain": 0.46,
+      "fadeIn": 2.5,
+      "fadeOut": 2.5
+    }
+  ],
+  "recording": {
+    "files": [
+      "chapter_15.wav"
+    ]
+  },
+  "narration": "recorded"
+}

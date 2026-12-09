@@ -31,7 +31,7 @@ Its attention returned to her, its voice emanating from the grates she was lying
 
 Imani strained desperately to move her body. She closed her eyes, accepting the end.
 
-"So, which one are you?" The sound of Doctor Yakov Razumovsky's question severed the tension. She opened her eyes. The entity was no longer leaning over her. It was upright and facing the lab's hydraulic doors.
+"So. Which one are you?" The sound of Doctor Yakov Razumovsky's question severed the tension. She opened her eyes. The entity was no longer leaning over her. It was upright and facing the lab's hydraulic doors.
 
 The figure's tone emanated through the room, different this time. It wavered. "What is this? Obscurity. There is ambiguity in the timeline. You do not stand there."
 
@@ -57,7 +57,7 @@ Imani felt her eyes becoming leaden. The pauses between her ragged breaths were 
 
 Parity touched the side of its own head. "You. I do not understand this. It is 'new'." 
 
-"You think systematically, Parity. But reality is chaotic. You're not leaving this place." Razumovsky's polished shoes stepped into Imani's peripheral vision, moving rapidly now toward his station.
+"You think in systems, Parity. Reality is chaos. From this place, you do not leave." Razumovsky's polished shoes stepped into Imani's peripheral vision, moving rapidly now toward his station.
 
 The entity vanished toward Razumovsky in a blur of fractured motion. *No!* Imani wanted to scream.
 

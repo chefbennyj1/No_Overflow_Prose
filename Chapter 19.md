@@ -5,7 +5,7 @@ The dark of the lab's observation deck felt suffocating. Bronze holographic circ
 
 Before Imani could move, the lab's overhead intercom crackled to life. Static cut through, followed by Yakov Razumovsky's voice. Stripped of its usual arrogance. Breathless, frantic, he was speaking into a microphone from somewhere deep in the stairwell. 
 
-"Imani! It wasn't supposed to break through the boundary! Don't let it see you move!" His voice echoed through the lab. " Run!"
+"Imani! It should not have broken through the boundary! Do not let it see you move!" His voice echoed through the lab. "Run!"
 
 Imani was already backing away, her eyes locked on the porcelain-white figure in front of her. She edged toward the red manual lockdown lever on the far wall. She would be trapped with the entity, but it couldn't be allowed to leave. 
 

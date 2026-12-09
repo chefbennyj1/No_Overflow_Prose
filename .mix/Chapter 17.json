@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "tracks": [
+    {
+      "id": "fx1",
+      "name": "Effects 1",
+      "volume": 1
+    },
+    {
+      "id": "fx2",
+      "name": "Effects 2",
+      "volume": 1
+    }
+  ],
+  "clips": [],
+  "regions": [
+    {
+      "id": "rmwsdzdrvdpte",
+      "track": "ambient",
+      "file": "AMBInd-Large_empty_concrete-Elevenlabs.mp3",
+      "from": {
+        "text": "on the sbc in her hand, the string of text vigil had given rin stabilized, resolving into a specific serial number on th",
+        "index": 0,
+        "offset": -1.2,
+        "at": 0
+      },
+      "to": {
+        "text": "the only light in the room came from the piercing beams of vigil's eyes. as she looked around the dark hangar, the harsh",
+        "index": 25,
+        "offset": 27.372,
+        "at": 284.707
+      },
+      "gain": 1,
+      "fadeIn": 2.5,
+      "fadeOut": 2.5
+    },
+    {
+      "id": "rmwub1xo7z201",
+      "track": "music",
+      "file": "Derelict Hull Drift.mp3",
+      "from": {
+        "text": "on the sbc in her hand, the string of text vigil had given rin stabilized, resolving into a specific serial number on th",
+        "index": 0,
+        "offset": -1.2,
+        "at": 0
+      },
+      "to": {
+        "text": "\"yeah. r a,\" rin said, looking over the slender, unassuming carbon-fiber frame. \"a decommissioned renewal agent.\"",
+        "index": 9,
+        "offset": 6.97,
+        "at": 100.5
+      },
+      "gain": 0.56,
+      "fadeIn": 2.5,
+      "fadeOut": 2.5
+    },
+    {
+      "id": "rmwub28a7zkrv",
+      "track": "music",
+      "file": "Derelict Hull Drift (1).mp3",
+      "from": {
+        "text": "\"yeah. r a,\" rin said, looking over the slender, unassuming carbon-fiber frame. \"a decommissioned renewal agent.\"",
+        "index": 9,
+        "offset": 0.462,
+        "at": 93.992
+      },
+      "to": {
+        "text": "the only light in the room came from the piercing beams of vigil's eyes. as she looked around the dark hangar, the harsh",
+        "index": 25,
+        "offset": 18.407,
+        "at": 275.742
+      },
+      "gain": 0.67,
+      "fadeIn": 2.5,
+      "fadeOut": 2.5
+    }
+  ],
+  "recording": {
+    "files": [
+      "chapter_17.wav"
+    ]
+  },
+  "narration": "recorded"
+}

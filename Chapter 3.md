@@ -29,7 +29,7 @@ The man sat back. Across from him sat a skeletal woman beneath an impeccably tai
 
 "Service access to the sites, just like we agreed," Rin said, her voice loud over the falling rain. She knew who the woman in the car was. The Madame didn't come down to the street for janitor codes.
 
-The man snatched the drive up. He turned it over in his heavy hands before presenting it to the old woman. 
+The man snatched the drive up. He turned it over in his rough hands before presenting it to the old woman. 
 
 The Madame took it, turning the drive over in her diamond-ringed fingers. "It seems you have a small issue of the Renewal following you down here, Erin Adler," her voice was low and gritty.
 

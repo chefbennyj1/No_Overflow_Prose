@@ -11,7 +11,7 @@ The smoke disrupted the hard-light matrix. The flickering light of the corrupted
 
 The young officer on the display shifted uncomfortably. Digital artifacts crawled at his edges. "They accessed—" The young man's eyes went somewhere off-frame. "Everything, Doctor."
 
-Razumovsky took a deliberately slow drag from his cigarette. The end flared, reflecting in the black glass of his lenses. His voice remained quiet. He leaned forward into the light of the projection, and the young man on the other side of it leaned back. "Incompetence of the Renewal has jeopardized my work."
+Razumovsky took a deliberately slow drag from his cigarette, the projection's light caught in the black glass of his lenses. His voice remained quiet. He leaned forward into the light of the projection, and the young man on the other side of it leaned back. "Incompetence of the Renewal has jeopardized my work."
 
 "The Corporation is treating this breach as a critical priority," the officer replied quickly, his tone practiced but tight with underlying panic. "Sweeps are active in the Dead Circuits as we speak. Redacted logs from your terminal have been forwarded to Oshima PD to aid in the hunt."
 

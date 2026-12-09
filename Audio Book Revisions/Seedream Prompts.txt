@@ -1,0 +1,138 @@
+========================================
+DETECTIVE VICTOR GRAVES - SEEDREAM PROMPTS
+========================================
+
+--- PROMPT 1: MEDIUM-WIDE NOIR HERO SHOT (9:16 VERTICAL) ---
+
+Cinematic neo-noir photograph, 9:16 vertical composition. Detective Victor Graves, a weathered, tired man in his early forties with albinism: stark pale skin, untamed messy white hair damp from rain, and piercing pale albinotic eyes slightly squinted against the harsh glare. He wears a heavy, worn, rain-soaked black trench coat with the collar turned up over a rumpled dark shirt and loosened tie. A burning cigarette rests between his lips, thin gray smoke curling into the freezing night air. In his right hand, held low and ready at his side, is a heavy retrofitted revolver that looks like a battered steel relic augmented with exposed twin magnetic rails running along the barrel, faint scorch marks on the metal, and a small glowing red indicator LED on the frame. He stands in a dark, rain-slicked cyberpunk alley in a dystopian lower city, thick volumetric fog swirling around brutalist concrete walls and wet asphalt. Moody chiaroscuro lighting with cold steel-blue shadows, distant sodium-orange streetlights, and faint red practical lights bleeding through the mist. Photorealistic, shot on 35mm anamorphic lens, shallow depth of field, fine film grain, hyper-detailed textures, dark gritty sci-fi noir atmosphere, matching Blade Runner and Ghost in the Shell realism, no text, no watermark.
+
+
+--- PROMPT 2: TIGHTER PORTRAIT & GUN FOCUS (9:16 VERTICAL) ---
+
+Cinematic close-up to medium portrait, 9:16 vertical frame, dark sci-fi neo-noir photography. Detective Victor Graves, a rugged, exhausted albino detective in his early forties with stark pale skin, a messy windblown mop of white hair, and pale light-sensitive albinotic eyes with dark shadows beneath them. He wears a damp, heavy black trench coat with a high collar, rain droplets beading on the fabric. He exhales a plume of cigarette smoke from a crushed cigarette clenched in the corner of his mouth. Raised near chest level in his weathered hand is a custom retrofitted heavy steel revolver modified with sleek industrial magnetic rails mounted along the barrel, subtle electrical heat shimmer, and a sharp glowing red ready-indicator light on the receiver. Behind him, out-of-focus towering dark skyscrapers disappear into freezing fog and falling snow, lit by muted amber streetlamps and cold blue ambient reflections. Photorealistic 35mm cinema still, dramatic rim lighting, deep shadows, tactile metal and skin detail, natural film grain, no text, no watermark.
+
+
+========================================
+PARITY - SEEDREAM PROMPTS (USE Parity.jpeg AS REFERENCE)
+========================================
+
+--- PROMPT 1: THE CAGE BREAK - MNEMOSYNE LAB (9:16 VERTICAL) ---
+
+Using the exact porcelain-white crystalline entity from the reference image: smooth sculpted glossy white silicate mannequin-like feminine form with glowing fine bronze circuit traces along her face, shoulders, torso, and limbs, flat pitch-black hollow eyes with an emotionless stare, and long straight black hair hanging perfectly still down her back. 9:16 vertical cinematic sci-fi horror still. She floats weightlessly with toes pointed downward just outside a shattered, sparking holographic containment cylinder in a vast, freezing subterranean laboratory forty stories underground. Pale white-bronze arcs of electricity hiss and snap from her porcelain fingertips. Heavy frost and freezing white mist creep across dark steel floor grates beneath her. Behind her, dark server racks and red emergency diagnostic lights reflect sharply across her glassy porcelain skin, with subtle gravitational lensing warping the background light around her silhouette. Photorealistic 35mm cinema still, dramatic cold rim lighting, deep shadows, volumetric mist, hyper-detailed glass and metal textures, fine film grain, no text, no watermark.
+
+
+--- PROMPT 2: ABOVE THE FROSTED TOWER - HERO SHOT (9:16 VERTICAL) ---
+
+Using the exact porcelain-white crystalline entity from the reference image: smooth sculpted glossy white silicate mannequin-like feminine form with glowing fine bronze circuit traces etched across her cheek, neck, arms, and body, completely black hollow unblinking eyes, and long straight black hair that stays eerily motionless despite the high-altitude wind. 9:16 vertical cinematic sci-fi epic still, low-angle hero perspective looking slightly upward. She hovers effortlessly in mid-air eighty stories above a dark dystopian cyberpunk city, suspended beside the frost-encrusted glass apex of a massive black skyscraper. Below her, a thick sea of gray fog is carved open in a massive circular clearing around the tower, revealing distant burning streets and columns of smoke far below. Frozen snowflakes hang completely motionless in the air around her, caught in fractured time. Subtle gravitational lensing bends and doubles the frosted glass edges of the tower behind her. Harsh, cold morning sunlight strikes her blinding white porcelain form from the side, casting dramatic high-contrast shadows. Photorealistic 35mm anamorphic cinema still, IMAX scale, hyper-detailed frost and glassy silicate reflections, dark neo-noir sci-fi tone, no text, no watermark.
+
+
+========================================
+RIN (ERIN ADLER) - SEEDREAM PROMPTS
+========================================
+
+--- PROMPT 1: FUGITIVE IN THE RAIN - PART 2 HERO SHOT (9:16 VERTICAL) ---
+
+Cinematic neo-noir cyberpunk photograph, 9:16 vertical composition. Rin, a scrappy, street-hardened young woman in her early twenties with sharp, defiant dark eyes and a jet-black hime-cut bob with a jagged sidelock plastered damp against her cheek. A subtle fading yellowed bruise marks the edge of her jawline and a small healed cut sits on her lower lip. She wears a damp, fitted white cotton tank top and a prisoner-orange correctional jumpsuit peeled down and tied tightly around her waist, the loose orange pants soaked at the hems above worn sneakers. She stands alert in the middle of a flooded, riot-torn lower-city street at night, catching her breath in heavy pouring rain. Behind her, the burning wreckage of an overturned futuristic mag-car hisses steam into the rain, surrounded by shattered storefront glass, wet spray-painted concrete barricades, and towering brutalist dark skyscrapers vanishing into thick fog. Distant red and blue police cruiser lights bleed through the mist and reflect across the wet asphalt. Photorealistic 35mm anamorphic cinema still, shallow depth of field, moody chiaroscuro lighting, natural rain droplets on skin and fabric, fine film grain, gritty sci-fi noir realism, no text, no watermark.
+
+
+--- PROMPT 2: CLOSER PORTRAIT - FREEZING FOG CLEARING (9:16 VERTICAL) ---
+
+Cinematic medium close-up portrait, 9:16 vertical frame, dark sci-fi neo-noir photography. Rin, a resilient young woman in her early twenties with dark, intense eyes, pale weathered skin, a subtle fading bruise along her jaw, and wet jet-black hair styled in a sharp hime-cut bob with a jagged sidelock framing her face. She wears a thin damp white tank top with the sleeves of an orange prison jumpsuit tied at her waist, shivering slightly as white breath steams from her lips in the freezing night air. Fine snowflakes dust her hair and bare shoulders. Her head is tilted slightly upward, gazing out of frame with quiet awe and defiance, a sharp reflection of cold blue-white light glowing in her dark eyes. Behind her, out-of-focus orange sodium streetlights cut through falling snow and a towering wall of gray urban fog. Photorealistic 35mm cinema still, dramatic cold blue and amber rim lighting, tactile skin and hair detail, shallow depth of field, natural film grain, no text, no watermark.
+
+
+========================================
+VIGIL - SEEDREAM PROMPTS (USE Vigil.jpeg AS REFERENCE)
+========================================
+
+--- PROMPT 1: REBIRTH IN THE MNEMOSYNE PIT - HERO SHOT (9:16 VERTICAL) ---
+
+Using the exact dark shadow entity from the reference image: smooth sculpted matte-obsidian silhouette carved from absolute shadow with fine glowing silver and pale-blue geometric circuit traces pulsing across her shoulders, torso, and limbs, long stark white hair, and blazing glowing blue-white eyes with subtle twin light flares. 9:16 vertical cinematic sci-fi epic still. She hovers weightless in the center of a vast, dark subterranean laboratory above a sunken pit of glowing blue-white mist and tall white pillars. Hundreds of glowing, burning carbon-fiber and metal shards from a detonated android chassis orbit slowly around her body like suspended atomic rings in dilated time. Jagged arcs of blinding electric blue lightning snap between the white pillars behind her as freezing white mist coils upward in a vortex from the floor grating. Shattered dark glass screens and sparks hang motionless in the air. Dramatic cold blue-white backlighting, deep obsidian shadows, hyper-detailed mist and glowing embers, photorealistic 35mm anamorphic cinema still, IMAX scale, fine film grain, no text, no watermark.
+
+
+--- PROMPT 2: ABOVE THE CRACKED PLAZA - CONFRONTATION (9:16 VERTICAL) ---
+
+Using the exact dark shadow entity from the reference image: smooth sculpted matte-obsidian feminine silhouette darker than the surrounding air, etched with living silver and pale-blue light traces, long stark white hair, and intense glowing blue-white eyes. 9:16 vertical cinematic sci-fi still, dramatic low-angle shot. She hovers a few feet above a fractured, frost-covered black stone city plaza as deep glowing fissures crack open beneath her. Fine filaments of glowing blue light fray and trail gently off her dark edges like burning thread. Frozen snowflakes and shattered glass dust hang completely motionless in mid-air around her. Her gaze is locked upward toward a blinding cold light descending from a massive, tilted, frost-covered glass skyscraper towering into the smoke and mist behind her. Dark apocalyptic cyberpunk atmosphere, high-contrast cold steel-blue and silver lighting, volumetric fog, photorealistic 35mm cinema still, fine film grain, no text, no watermark.
+
+
+========================================
+IMANI MARLOWE - SEEDREAM PROMPTS
+========================================
+
+--- PROMPT 1: MNEMOSYNE OBSERVATION DECK - HERO SHOT (9:16 VERTICAL) ---
+
+Cinematic neo-noir sci-fi photograph, 9:16 vertical composition. Imani Marlowe, a brilliant, commanding Black woman in her late thirties to early forties with rich dark skin, intense piercing golden-brown eyes with subtle dark shadows of exhaustion beneath them, and shoulder-length dark textured natural hair lightly windswept. She wears a crisp, tailored ankle-length white laboratory coat open over a sleek matte-black turtleneck, holding a thin translucent glass data tablet glowing softly with cyan and crimson telemetry lines. She stands beside a brushed steel observation railing overlooking the vast, dark subterranean Mnemosyne Engine laboratory. Behind and below her, massive angled white monolith pillars rise out of a sunken pit swirling with cold blue-white coolant mist, while dark glass server walls and faint red diagnostic lights recede into deep shadow. Photorealistic 35mm anamorphic cinema still, moody chiaroscuro lighting with cool steel-blue rim light from the pit below and subtle red accents across her coat, shallow depth of field, tactile skin and fabric detail, fine film grain, matching Blade Runner and Ghost in the Shell realism, no text, no watermark.
+
+
+--- PROMPT 2: DIAGNOSTIC CONSOLE - RED ALERT CLOSE-UP (9:16 VERTICAL) ---
+
+Cinematic medium close-up portrait, 9:16 vertical frame, dark sci-fi neo-noir photography. Imani Marlowe, a focused, strained Black woman in her late thirties with dark skin, shoulder-length textured dark hair, and intense golden-brown eyes locked forward in quiet alarm. She wears a crisp white lab coat over a black high-necked top, standing before a massive transparent holographic glass terminal in a dark subterranean server laboratory. Harsh crimson warning light and cascading blurred error telemetry reflect sharply across her dark skin and eyes while cold blue mist rises softly behind her from the glowing engine pit below. Dramatic high-contrast chiaroscuro lighting, deep obsidian shadows, photorealistic 35mm cinema still, shallow depth of field, fine natural film grain, no text, no watermark.
+
+
+========================================
+IRIS ITO - SEEDREAM PROMPTS
+========================================
+
+--- PROMPT 1: CLEAN-ROOM CORRIDOR - HORIZON ANALYST (9:16 VERTICAL) ---
+
+Cinematic neo-noir sci-fi photograph, 9:16 vertical composition. Iris Ito, a brilliant, slightly frazzled Japanese-American woman in her mid-twenties who defies strict corporate polish, with unkempt messy black hair falling in loose strands around her face, distinctive black-rimmed glasses, and thin gold hoop earrings. Caught mid-thought with an anxious, intensely focused expression, she reaches up with one hand to nervously push her glasses up the bridge of her nose while clutching a glowing translucent cyan data tablet and stylus against her chest with her other arm. She wears a slightly rumpled white lab coat open over a fitted black turtleneck, with a glowing corporate security clearance badge clipped at her waist. She stands in a cold, shadowed corporate research corridor lined with floor-to-ceiling tinted glass windows overlooking dimly lit clean rooms with frosted steel vats, glowing blue diagnostic monitors, and subtle red warning lights. Photorealistic 35mm anamorphic cinema still, cool cyan tablet light reflecting in her lenses, muted amber corridor accents, shallow depth of field, fine natural film grain, dark gritty sci-fi noir realism, no text, no watermark.
+
+
+--- PROMPT 2: BIO-CONTAINMENT SUITE - YELLOW SUIT (9:16 VERTICAL) ---
+
+Cinematic medium portrait, 9:16 vertical frame, dark sci-fi neo-noir photography. Iris Ito, a tense, resourceful Japanese-American woman in her mid-twenties with messy black hair, thin gold hoop earrings, and black-rimmed glasses. She wears a bulky yellow bio-containment suit with the hood pushed down behind her shoulders, a stolen plastic security badge clipped to her hip, using a gloved hand to nervously adjust her glasses as she glances watchfully toward a frosted glass isolation-room door. Behind her, muted afternoon light filters through hospital window blinds across dimly glowing medical telemetry monitors and sterile metallic surfaces. Photorealistic 35mm cinema still, moody clinical shadows balanced with warm window rim light and pale cyan monitor reflections, tactile fabric and skin detail, shallow depth of field, natural film grain, no text, no watermark.
+
+
+========================================
+OFFICER FRANK HARLAN - SEEDREAM PROMPTS
+========================================
+
+--- PROMPT 1: LOWER-CITY RAIN - DETECTIVE HERO SHOT (9:16 VERTICAL) ---
+
+Cinematic neo-noir photograph, 9:16 vertical composition. Officer Frank Harlan, a sturdy, grounded Black detective in his late thirties to early forties with dark skin, short closely-cropped dark hair, a neatly trimmed dark beard, and sharp, wary brown eyes, rain droplets glistening on his brow. He wears a sharp, rain-dampened charcoal-grey three-piece suit with the jacket open over a matching grey vest, a rumpled white dress shirt, and a slightly loosened dark tie, with a metallic silver police shield badge clipped clearly at his belt. Alert and resolute, glancing watchfully off-camera, he holds a matte-black tactical police service pistol low and ready in his right hand. He stands in heavy pouring rain beside a wet brutalist concrete pillar and an industrial stairwell entrance on a dark cyberpunk lower-city street at night, thick volumetric fog swirling over wet asphalt as distant sodium-orange streetlamps and faint red-and-blue police cruiser lights bleed through the mist. Photorealistic 35mm anamorphic cinema still, split warm amber and cold steel-blue chiaroscuro lighting, shallow depth of field, tactile wet wool and skin detail, fine film grain, matching Blade Runner realism, no text, no watermark.
+
+
+--- PROMPT 2: CORPORATE STAIRWELL - SIDEARM DRAWN (9:16 VERTICAL) ---
+
+Cinematic medium close-up, 9:16 vertical frame, dark sci-fi neo-noir photography. Officer Frank Harlan, a weathered, determined Black detective in his late thirties with dark skin, short dark hair, neatly trimmed beard, and a thin sheen of sweat on his forehead. He wears a slightly rumpled charcoal-grey suit, vest, and loosened dark tie, his silver badge catching harsh overhead light. Positioned inside a grim, narrow concrete corporate maintenance stairwell, he holds a matte-black tactical service pistol raised and ready beside a compact tactical flashlight beam slicing through lingering white haze. Flickering cold industrial fluorescent lighting above casts stark steel-blue shadows across damp brutalist concrete walls and metal handrails, with a faint crimson glow creeping up from the landing below. Photorealistic 35mm cinema still, high-contrast noir lighting, shallow depth of field, fine film grain, no text, no watermark.
+
+
+========================================
+RENEWAL AGENT (FEMALE) - SEEDREAM PROMPTS
+========================================
+
+--- PROMPT 1: STERILE CORRIDOR - ENFORCEMENT STANCE (9:16 VERTICAL) ---
+
+Cinematic neo-noir sci-fi photograph, 9:16 vertical composition. A female Takeda-Holden Renewal Agent with a slender, athletic feminine silhouette and eerie mechanical stillness. She is clad in sleek, form-fitting, segmented matte-and-gloss black tactical cybernetic armor plating with subtle carbon-fiber weave, armored gauntlets, and heavy tactical boots. Her face is completely obscured by a smooth, glossy pitch-black faceless full helmet with an opaque visor, sliced down the exact center by a single vertical glowing heated crimson-red optical seam that casts a faint red reflection onto her armored collar. Standing poised and lethal in a three-quarter medium-full stance, she holds a sleek matte-black futuristic tactical handgun lowered at the ready, with tactical belt pouches and a matte-black cylindrical gas canister marked with a faded yellow stripe clipped at her waist. She stands in a cold, sterile, dimly lit futuristic corporate corridor with polished dark concrete floors, harsh cold-white overhead strip lighting creating crisp specular highlights on her black armor, and thin low-lying mist. Photorealistic 35mm anamorphic cinema still, high-contrast steel-blue and crimson accent lighting, fine film grain, Blade Runner and Ghost in the Shell realism, no text, no watermark.
+
+
+--- PROMPT 2: TRANSIT TUNNEL BLOCKADE - TIGHTER PORTRAIT (9:16 VERTICAL) ---
+
+Cinematic medium portrait, 9:16 vertical frame, dark sci-fi neo-noir photography. A female Takeda-Holden Renewal Agent in sleek, form-fitting segmented matte-and-gloss black tactical armor and a smooth, glossy pitch-black faceless helmet. A razor-sharp vertical glowing crimson-red sensor seam bisects the center of her dark faceplate, flaring brightly in the gloom as it scans down a dark subterranean concrete transit tunnel. She grips a matte-black tactical control-baton at the ready, a yellow-striped gas canister visible at her utility belt. Behind her, blurred cold-white terminal lights, drifting tunnel dust, and the streaking motion blur of a passing futuristic mag-train illuminate the damp concrete walls. Photorealistic 35mm cinema still, dramatic stark rim lighting, intense specular armor reflections, shallow depth of field, fine film grain, no text, no watermark.
+
+
+========================================
+RENEWAL AGENT (MALE) - SEEDREAM PROMPTS
+========================================
+
+--- PROMPT 1: CONCRETE STAIRWELL - TACTICAL ADVANCE (9:16 VERTICAL) ---
+
+Cinematic neo-noir sci-fi photograph, 9:16 vertical composition, dramatic low-angle hero shot. A towering, broad-shouldered male Takeda-Holden Renewal Agent exuding cold, inhuman precision and silent lethal authority. He is clad in heavy, sleek segmented matte-and-gloss black tactical cybernetic armor plating with reinforced chest armor, angular layered shoulder pauldrons, armored gauntlets, and heavy tactical boots. His face is completely concealed by a smooth, glossy pitch-black faceless full helmet with a single vertical glowing heated crimson-red optical seam slicing straight down the center of the dark glass faceplate, casting an intense red sheen across his chest armor and the surrounding concrete. He stands imposingly on the steps of a grim, damp brutalist concrete maintenance stairwell, gripping a heavy matte-black tactical control-baton in his right hand, with a faded-yellow-banded matte-black gas canister clipped to his tactical belt. A harsh, focused white tactical light mounted at his shoulder pierces forward through drifting mist beneath flickering cold overhead fluorescent fixtures. Photorealistic 35mm anamorphic cinema still, deep steel-blue shadows, vivid crimson light spill, tactile concrete and armor detail, fine film grain, no text, no watermark.
+
+
+--- PROMPT 2: CLOSE-UP SCAN - PULSING CRIMSON SEAM (9:16 VERTICAL) ---
+
+Cinematic tight medium close-up, 9:16 vertical frame, dark sci-fi neo-noir photography. A towering male Takeda-Holden Renewal Agent in heavy black segmented tactical armor and a glossy, faceless pitch-black full helmet filling the upper frame from a slightly low, intimidating angle. The single vertical slice of heated crimson light down the center of his black glass faceplate flares intensely as it scans forward, spilling harsh red reflections across wet brutalist concrete and his matte-black shoulder plating. A blinding shoulder-mounted tactical light cuts across the dark stairwell air, illuminating fine dust and condensation in the volumetric haze. Photorealistic 35mm cinema still, extreme chiaroscuro contrast, razor-sharp material realism, fine natural film grain, no text, no watermark.
+
+
+========================================
+DOCTOR YAKOV RAZUMOVSKY - SEEDREAM PROMPTS
+========================================
+
+--- PROMPT 1: MNEMOSYNE ENGINE PIT - HERO SHOT (9:16 VERTICAL) ---
+
+Cinematic neo-noir sci-fi photograph, 9:16 vertical composition. Doctor Yakov Razumovsky, an imposing, gaunt Russian scientist in his early sixties with sharp, deeply weathered and lined features, wild untamed stark white hair, and perfectly circular blacked-out sunglasses that completely hide his eyes. He wears a crisp, long white laboratory coat over a dark formal dress shirt and dark tie, hands resting calmly along a cold brushed-steel observation railing. A burning cigarette sits between his lips, its vivid orange-red ember glowing in the shadows as a thin plume of gray smoke curls upward. He stands overlooking the vast, dark subterranean Mnemosyne Engine laboratory; behind and below him, towering angled white monolith pillars thrust upward from a sunken pit swirling with dense cold blue-white coolant mist and glowing blue telemetry streams that reflect sharply across the round black lenses of his glasses. Subtle clinical detachment and cold, quiet hubris in his posture. Photorealistic 35mm anamorphic cinema still, stark high-contrast chiaroscuro lighting with cold steel-blue rim light, deep obsidian shadows, tactile skin and wool detail, fine film grain, matching Blade Runner and Ghost in the Shell realism, no text, no watermark.
+
+
+--- PROMPT 2: HIGH-ALTITUDE TERRACE - ABOVE THE FOG (9:16 VERTICAL) ---
+
+Cinematic medium close-up portrait, 9:16 vertical frame, dark sci-fi neo-noir photography. Doctor Yakov Razumovsky, a stern, deeply wrinkled Russian chief architect in his early sixties with wild windswept stark white hair and perfectly circular blacked-out sunglasses. Wearing a crisp long white lab coat over a dark formal shirt and tie, he leans slightly against a sleek alloy balcony railing high above the clouds on an executive black-glass skyscraper terrace at dawn. He holds a smoldering cigarette near his lips, thin smoke skimming away on the high-altitude wind, his expression cold and calculating with a faint, humorless half-smile. Behind him, tinted black corporate glass refracts the pale cold blue-and-ivory morning sky above an endless, opaque sea of gray cloud cover completely burying the lower city below. Photorealistic 35mm cinema still, crisp architectural reflections in his dark round lenses, dramatic high-contrast natural dawn light, shallow depth of field, fine natural film grain, no text, no watermark.

@@ -1,0 +1,48 @@
+========================================
+OPTION 1: FULL CAST TRAILER (~525 chars)
+========================================
+
+Forty stories beneath Oshima, the cage just broke.
+
+A black-hole intelligence has stepped out of the dark, and time itself is starting to fracture.
+
+In the ruined streets below, a fugitive girl and a shotgun-toting smuggler are out of places to run. A tired detective is out of time, standing between the city and an army of machines. And the only intelligence built to stop the monster has already been broken by it once.
+
+No Overflow: The Parity Effect.
+
+Part One is streaming now. Part Two is coming soon.
+
+
+========================================
+OPTION 2: NOIR TENSION HOOK (~475 chars)
+========================================
+
+They built a black hole in the middle of the city. And they lost control of what walked out.
+
+She sees every life from first breath to last. Every escape route. Every ending.
+
+Except one detective she cannot read. One broken intelligence fighting to come back whole. And two runaways caught in the wreckage of a dying city.
+
+When the fog clears, nobody walks away clean.
+
+No Overflow: The Parity Effect. Part One is out now. Part Two is coming soon.
+
+
+========================================
+VISUAL CUT GUIDE (DO NOT PASTE INTO ELEVENLABS)
+========================================
+
+Option 1:
+- "Forty stories beneath Oshima... starting to fracture." -> Parity
+- "a fugitive girl..." -> Rin
+- "...and a shotgun-toting smuggler..." -> Harper
+- "A tired detective is out of time..." -> Detective Graves
+- "And the only intelligence built to stop the monster..." -> Vigil
+- "No Overflow: The Parity Effect..." -> Book cover / title card
+
+Option 2:
+- "They built a black hole... Every ending." -> Parity
+- "Except one detective she cannot read." -> Detective Graves
+- "One broken intelligence fighting to come back whole." -> Vigil
+- "And two runaways caught in the wreckage..." -> Rin -> Harper
+- "When the fog clears..." -> Flash Parity / Vigil -> Book cover / title card

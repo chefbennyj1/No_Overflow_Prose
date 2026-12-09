@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "tracks": [
+    {
+      "id": "fx1",
+      "name": "Effects 1",
+      "volume": 1
+    },
+    {
+      "id": "fx2",
+      "name": "Effects 2",
+      "volume": 1
+    }
+  ],
+  "clips": [],
+  "regions": [
+    {
+      "id": "rmwu5kiic920k",
+      "track": "music",
+      "file": "Blackwell.mp3",
+      "from": {
+        "text": "the dead circuits didn't get cold. at the base of the tahkehh-da holden tower, the concrete under harper's boots was ice",
+        "index": 0,
+        "offset": -1.2,
+        "at": 0
+      },
+      "to": {
+        "text": "before them, a grated staircase stepped down onto a steel walkway, suspended in a concrete tunnel. long yellow light tub",
+        "index": 46,
+        "offset": 15.62,
+        "at": 517.93
+      },
+      "gain": 1,
+      "fadeIn": 2.5,
+      "fadeOut": 2.5
+    }
+  ],
+  "recording": {
+    "files": [
+      "chapter_12.wav"
+    ]
+  },
+  "narration": "recorded"
+}

@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "tracks": [
+    {
+      "id": "fx1",
+      "name": "Effects 1",
+      "volume": 1
+    },
+    {
+      "id": "fx2",
+      "name": "Effects 2",
+      "volume": 1
+    }
+  ],
+  "clips": [],
+  "regions": [
+    {
+      "id": "rmwu4m848qrk2",
+      "track": "music",
+      "file": "Dark Orbit Bell.mp3",
+      "from": {
+        "text": "victor's mag-car idled at a transit intersection in the lower grid. the thick fog swirling across the windshield glowing",
+        "index": 0,
+        "offset": -1.2,
+        "at": 0
+      },
+      "to": {
+        "text": "\"the detectives are with me,\" she said, looking directly at victor, her eyes wide with a poorly concealed terror. \"this",
+        "index": 51,
+        "offset": 13.15,
+        "at": 620.625
+      },
+      "gain": 0.5,
+      "fadeIn": 2.5,
+      "fadeOut": 2.5
+    }
+  ],
+  "recording": {
+    "files": [
+      "chapter_14.wav"
+    ]
+  },
+  "narration": "recorded"
+}
