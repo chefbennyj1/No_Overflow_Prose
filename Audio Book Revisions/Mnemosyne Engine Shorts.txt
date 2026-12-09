@@ -1,0 +1,102 @@
+========================================
+SHORT 1: CAUSALITY (~500 chars)
+========================================
+
+Causality. Nothing in the universe moves faster than cause and effect. Push past it, and the order of things comes loose.
+
+Takeda-Holden built a machine to break it. Buried beneath their tower, below the bedrock, sits the Mnemosyne Engine. A cage, built to hold an anti-star.
+
+The Board wants smarter AI to predict their margins. Doctor Yakov Razumovsky wants something else.
+
+He calls it his singularity.
+
+He's wrong about whose it is.
+
+No Overflow: The Parity Effect. Part One is streaming now.
+
+
+========================================
+SHORT 2: PREDICTED RESONANCE (~560 chars)
+========================================
+
+Day one. The Mnemosyne Engine comes online, and the Board is watching.
+
+At the back of the lab, an analyst sees something in the numbers. A mass displacement anomaly. Gravitational shear. Containment, slipping out of phase.
+
+Her supervisor shuts her down. "That is a predicted resonance."
+
+The doctor in charge says nothing. He already knows her numbers are good.
+
+Because the anomaly is a distraction. The real experiment is hiding in the logs.
+
+And it's already growing in the dark.
+
+No Overflow: The Parity Effect. Part One is streaming now.
+
+
+========================================
+SHORT 3: RUN (~540 chars)
+========================================
+
+Beneath the bedrock, the core of the Mnemosyne Engine isn't circuitry. It's a door.
+
+On the other side, a single second stretches forever. And something has woken up against the event horizon.
+
+It sees every life, from its first breath to its last. Every branch it might take.
+
+They built it to be studied. Then one night, a line appeared on a terminal in the lab.
+
+Doctor Imani Marlowe. Run.
+
+A machine doesn't panic. To send that warning, it had to learn to fear.
+
+No Overflow: The Parity Effect. Part One is streaming now.
+
+
+========================================
+VISUAL CUT GUIDE (DO NOT PASTE INTO ELEVENLABS)
+========================================
+
+Short 1: Causality
+- "Causality... comes loose." -> Black screen, slow push on fog / white light
+- "Takeda-Holden built a machine..." -> Tower
+- "...a cage, built to hold an anti-star." -> The pit: white pillars, coolant fog, falling log text (Seedream shot needed)
+- "The Board wants smarter AI..." -> Grid of faceless executive silhouettes (or skip to Razumovsky)
+- "Doctor Yakov Razumovsky..." -> Razumovsky
+- "He calls it his singularity." -> Hold on Razumovsky, slow zoom into his dark lenses
+- "He's wrong about whose it is." -> Hard cut: Parity
+- "No Overflow..." -> Book cover / title card
+
+Short 2: Predicted Resonance
+- "Day one..." -> The pit powering up / Tower
+- "At the back of the lab, an analyst..." -> Iris
+- "Her supervisor shuts her down..." -> Imani
+- "The doctor in charge says nothing..." -> Razumovsky
+- "Because the anomaly is a distraction..." -> Pillar screens, scrolling log text
+- "And it's already growing in the dark." -> Parity, in shadow
+- "No Overflow..." -> Book cover / title card
+
+Short 3: Run
+- "Beneath the bedrock... It's a door." -> The pit, fog
+- "On the other side, a single second..." -> Event horizon: looping white light
+- "...something has woken up..." -> Vigil (silhouette first, then reveal)
+- "It sees every life..." -> Vigil, holding
+- "They built it to be studied..." -> Imani at her terminal
+- "Doctor Imani Marlowe. Run." -> Black screen, the line typed out in terminal text. Let it sit a beat.
+- "A machine doesn't panic..." -> Vigil, eyes burning blue-white
+- "No Overflow..." -> Book cover / title card
+
+
+========================================
+NOTES
+========================================
+
+- Short 1 is the best opener for a cold audience. Most of it comes straight from
+  the book's first lines, so it doubles as a sample of how the book reads.
+- "He's wrong about whose it is" teases the Ch 39 line ("It was never my
+  singularity") without giving it away.
+- Short 3 needs a beat of silence before "Run." Mark it with a break tag or a
+  "..." in ElevenLabs if the voice rushes it.
+- The one new image these need is the engine pit: white pillars of different
+  heights with black screens, coolant fog pouring over the edge, blue and white
+  log text falling down the screens. It shows up in all three shorts.
