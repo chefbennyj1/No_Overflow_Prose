@@ -9,7 +9,7 @@ The lights overhead flickered and stayed dim before surging back to white.
 
 Iris backed away from the window. "The Company is going to lock down the hospital," she whispered. "We're out of time."
 
-Imani Marlowe lay in the mechanical bed, her ribs wrapped tight under a thin hospital gown. Her gaze shifted past Iris to the isolation supply cabinet by the sink.
+Imani lay in the mechanical bed, her ribs wrapped tight under a thin hospital gown. Her gaze shifted past Iris to the isolation supply cabinet by the sink.
 
 "You told them I was a pathogen risk," Imani rasped, her throat still raw.
 
