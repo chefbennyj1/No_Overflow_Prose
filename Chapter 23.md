@@ -35,7 +35,7 @@ Imani strained desperately to move her body. She closed her eyes, accepting the 
 
 The figure's tone emanated through the room, different this time. It wavered. "What is this? Obscurity. There is ambiguity in the timeline. You do not stand there."
 
-*Razumovsky. He was there.* Her pulse began to rush as her memory flashed sporadically. Her chest tightened. 
+*Razumovsky. He was there.* Imani's pulse began to rush as her memory flashed sporadically. Her chest tightened.
 
 "Yakov—" she choked. "Run." 
 
