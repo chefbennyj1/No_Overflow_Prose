@@ -15,7 +15,7 @@ Imani lay in the mechanical bed, her ribs wrapped tight under a thin hospital go
 
 Iris followed her eyes to the folded bags stacked on the bottom shelf. "That's—yes. That's what the chart says."
 
-"Then use it." Imani lifted her synthetic hand an inch off the rail. "A live asset stays in this room until Renewal moves her. A dead one goes to the sub-level morgue."
+"Then use it." Imani lifted her synthetic hand an inch off the rail. "A live asset stays in this room until Renewal moves her. A dead one goes to the morgue."
 
 Iris stared at the shelf. "A body bag."
 
@@ -87,7 +87,7 @@ The lead agent stepped out and caught the elevator door. He looked down at the b
 
 The agent nodded to her. Her grip on the metal rail loosened.
 
-"Fine, Doctor. We'll accompany you to the sub-level morgue."
+"Fine, Doctor. We'll accompany you to the morgue."
 
 "You are not wearing the proper protective equipment for close quarters with the subject," Iris said.
 
