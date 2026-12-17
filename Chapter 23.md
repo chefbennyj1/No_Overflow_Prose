@@ -21,7 +21,7 @@ On the floor. More aware this time of what was happening around her.
 
 A crushing weight pressed against her body, pinning her face to the grates of the lab, her eyes straining upwards to their corners. She blinked away the tears. 
 
-*The monster,* she thought. The entity's pale, glassy form hovered directly above her. Its eyes were curious as it inspected her brutalized body on the floor. Imani tried to speak, but no words were available to her.
+*The monster,* she thought. Her mind returned to the night in the lab. The entity's pale, glassy form hovered directly above her. Its eyes were curious as it inspected her brutalized body on the floor. Imani tried to speak, but no words were available to her.
 
 *What have we done?* Tears filled her eyes, then ran down her face.
 
