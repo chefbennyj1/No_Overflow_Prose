@@ -1,7 +1,7 @@
 ---
 music: Terrifying_Sadness.mp3
 ---
-Victor walked down the faded seafoam colored hallway of Oshima Civic Care. The blue and yellow checkered linoleum stuck to his boots. The fluorescent lights overhead died with an electrical buzz, then flickered back to life. 
+Victor walked down the faded seafoam colored hallway of Oshima Civic Care. The blue and yellow checkered linoleum stuck to his boot. The fluorescent lights overhead died with an electrical buzz, then flickered back to life.
 
 He stopped at the front desk, dragging the chained stylus across the visitor log. The nurse behind the desk looked up at him, her jaw working the same wet wad of gum. "Victor Graves, for Arthur Graves." 
 
