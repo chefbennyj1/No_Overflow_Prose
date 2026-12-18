@@ -19,7 +19,7 @@ He followed her eyeline to the door, where the guard stood against the wall with
 
 "Door's locked, kid," he said. "And you'll be back in your cell inside the hour."
 
-Something moved through her face that Victor had spent a month trying to put there.
+Something moved through her face that Victor had spent two weeks trying to put there.
 
 He leaned in and dropped his voice. "Erin. Talk to me."
 
@@ -29,7 +29,7 @@ She talked.
 
 Harlan's jaw set. He didn't move.
 
-It landed for Victor as a win. Four weeks of the folder and the pacing and the same six questions, and here it came, over cheap coffee. 
+It landed for Victor as a win. Two weeks of the folder and the pacing and the same six questions, and here it came, over cheap coffee. 
 
 "Keep going."
 
@@ -53,7 +53,7 @@ Oshima PD didn't run Renewal units. Oshima PD couldn't afford one.
 
 He felt the hot cup leave his fingers. It hit the tile and split, and black coffee ran out across the grout in a spreading sheet.
 
-Four weeks. A fake charge, a name that wasn't hers on the booking sheet, a cell in the back of a precinct too busy with riots to ask questions. Four weeks of standing between this kid and the Company — and the Company had walked right through the door.
+Two weeks. A fake charge, a name that wasn't hers on the booking sheet, a cell in the back of a precinct too busy with riots to ask questions. Two weeks of standing between this kid and the Company — and the Company had walked right through the door.
 
 They had found her. They'd sent one of their own to close the file.
 
@@ -125,4 +125,4 @@ A man yelled at one to move. It didn't move.
 
 Fifty officers in the dark, and not one machine moved when told. They had walked to the places where they would be most in the way, and stopped. The precinct synthetics were making a lane.
 
-Four weeks he had sat across from her. Four weeks of working her down, waiting on the day she broke and handed him the Madame of the Filament. She had just given him the target, but it wasn't a confession. It was an assignment. She had never been breaking. She'd been waiting on her ride.
+Two weeks he had sat across from her. Two weeks of working her down, waiting on the day she broke and handed him the Madame of the Filament. She had just given him the target, but it wasn't a confession. It was an assignment. She had never been breaking. She'd been waiting on her ride.

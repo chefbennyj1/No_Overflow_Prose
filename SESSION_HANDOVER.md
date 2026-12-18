@@ -8,7 +8,7 @@
 
 ## 2. Crucial Lore & Character Mechanics
 *   **Vigil (The Administrator):** Vigil is not a generic combat robot, and she is NOT snarky. She has no human ego. She resolves threats via calculated intellectual superiority (finishing sentences syllable-for-syllable) and hyper-optimized physical speed. 
-*   **Harper (The Survivor):** Harper is no longer just the girl who fixes rigs. A month of surviving on the outside has hardened her. She wields a black-market assault shotgun with military precision. She does NOT need an introduction to Vigil—Rin sacrificed herself a month ago to allow Harper and Vigil to escape deep storage together. Harper already knows exactly what Vigil is. 
+*   **Harper (The Survivor):** Harper is no longer just the girl who fixes rigs. Two weeks of surviving on the outside has hardened her. She wields a black-market assault shotgun with military precision. She does NOT need an introduction to Vigil—Rin sacrificed herself two weeks ago to allow Harper and Vigil to escape deep storage together. Harper already knows exactly what Vigil is. 
 *   **The Climax Rules:** The final fight between Vigil and Parity is a duel grounded in physics, not magic. Time dilation is a gravitational consequence of the engine. The engine must be *sealed*, which requires Blackwell's death to open the boundary and Parity being physically tackled into the engine by Vigil to balance the equation. 
 
 ## 3. The "Asshole Critic" Writing Rules

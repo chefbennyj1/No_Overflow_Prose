@@ -56,7 +56,7 @@ Hundreds of lifeless synthetics stood frozen along the tower steps and among the
 
 Harper let go of Rin's arm and walked back to the nearest of them. It had the face. The same jaw, the same mouth, the serial under its left eye gone gray. She pressed her thumb to it the way Vigil had, and held it there. Nothing lit.
 
-"A month on the run with her," Harper said. "Never once let me finish a damn sentence." She kept her thumb where it was. "She'd know what we—"
+"Two weeks on the run with her," Harper said. "Never once let me finish a damn sentence." She kept her thumb where it was. "She'd know what we—"
 
 She stopped. Nobody said it with her.
 

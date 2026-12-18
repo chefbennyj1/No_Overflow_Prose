@@ -1,7 +1,7 @@
 ---
 music: Terrifying_Sadness.mp3
 ---
-"Four weeks, Miss Adler." Detective Victor Graves sounded exhausted.
+"Two weeks, Miss Adler." Detective Victor Graves sounded exhausted.
 
 The orange, one-piece correctional jumpsuit Rin wore was a size too big. It hung loose off her shoulders, exposing the white cotton tank top underneath. A serial number was stenciled across the breast in block lettering: D.O.C. 3 9 8.
 
@@ -15,7 +15,7 @@ Victor cleared his throat, his brief moment of distraction vanishing behind a ha
 
 He dropped a plastic folder of thin sheets, their digital ink still shifting, onto the table, pinning it under his index finger as he stared down at her. "That file keeps getting bigger."
 
-It was the exact same set of questions he had been asking for a month. She knew better than to open her mouth. She kept her head down, glaring up at him.
+It was the exact same set of questions he had been asking for two weeks. She knew better than to open her mouth. She kept her head down, glaring up at him.
 
 "Let's go over it again," Victor said, pushing away from the table to pace the small room. "Corporate espionage, network subversion, infrastructure sabotage... it's a long sheet."
 
@@ -35,9 +35,9 @@ Rin shot back, her voice tightening. "If I give you the Madame, the Filament wil
 
 Victor's posture instantly shifted. He closed the distance until she could feel his breath against her cheek. His voice was absolute. "Do you want to know why you're still sitting here, kid?" He didn't wait for her to answer. "Because nobody at Renewal saw us walk you out of that building. They don't know you're in my custody. They don't know we caught their little security issue."
 
-Rin looked up at him. For the first time in a month, the reality clicked into place. It answered the single question she had been asking herself repeatedly in her cell: Why hadn't Renewal come to take care of her?
+Rin looked up at him. For the first time in two weeks, the reality clicked into place. It answered the single question she had been asking herself repeatedly in her cell: Why hadn't Renewal come to take care of her?
 
-Victor shot a subtle glance toward the security camera in the top corner of the room. "They think you're sitting in a cell for auto theft. The Madame left you to rot here for a month. She already burned you. I am the only wall between you and Renewal."
+Victor shot a subtle glance toward the security camera in the top corner of the room. "They think you're sitting in a cell for auto theft. The Madame left you to rot here for two weeks. She already burned you. I am the only wall between you and Renewal."
 
 The reality of her total isolation settled over her. The Madame had abandoned her. But, the detective was playing a dangerous game with Renewal—if they ever found out he had her. 
 

@@ -69,7 +69,7 @@ A car burning in the street lit up the inside of the ambulance as they passed it
 
 "They hit you," Harper said quietly.
 
-Rin didn't pull away. "Only for the first two weeks. Then they just... stopped."
+Rin didn't pull away. "Only for the first week. Then they just... stopped."
 
 "Why?"
 
@@ -113,7 +113,7 @@ Iris's breath caught.
 
 The wipers swept the windshield.
 
-"The beatings stopped," Rin said. "After two weeks. Was that him?"
+"The beatings stopped," Rin said. "After the first week. Was that him?"
 
 The synthetic turned and looked at her for the first time.
 

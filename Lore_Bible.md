@@ -212,8 +212,8 @@ Inside the engine's singularity, time is not a flowing river; it is merely a str
 
 ## 10. Timeline & Structure (Phase 1 to Phase 2)
 * **The Climax of Phase 1:** Phase 1 ends in Chapter 19/20. Rin sacrifices her freedom in Deep Storage to let Harper and the damaged Vigil escape. Meanwhile, Elena Marlowe is left comatose after Parity physically manifests and attacks her with a necrotic, frostbite-inducing touch.
-* **The Four-Week Loop:** While in the coma, Elena experiences time in a recursive loop, continuously reliving the moment of the attack and the doctors trying to save her. In reality, **four weeks** pass. 
-* **Phase 2 Opening (Chapter 21):** Phase 2 opens exactly four weeks after the attack. Rin has been rotting in a cell. Detective Victor Graves is interrogating her using the strict psychological progression of the **Reid Technique**. Crucially, Victor booked Rin under a fake charge (auto theft) to hide her from Renewal (the corporate hit squads), proving he is playing a highly illegal, rogue game to get to the Madame.
+* **The Two-Week Loop:** While in the coma, Elena experiences time in a recursive loop, continuously reliving the moment of the attack and the doctors trying to save her. In reality, **two weeks** pass. 
+* **Phase 2 Opening (Chapter 21):** Phase 2 opens exactly two weeks after the attack. Rin has been rotting in a cell. Detective Victor Graves is interrogating her using the strict psychological progression of the **Reid Technique**. Crucially, Victor booked Rin under a fake charge (auto theft) to hide her from Renewal (the corporate hit squads), proving he is playing a highly illegal, rogue game to get to the Madame.
 
 ## 11. The Civilian Uprising (Dual-Layered Chaos)
 The collapse of the physical/social world perfectly mirrors the collapse of the Engine's cosmic/digital world. The hubris of the Company is destroying the laws of physics, but it is also destroying the people in the lower city.

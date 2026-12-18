@@ -66,7 +66,7 @@ Above the collar, the morning light bent around Parity's porcelain skin. No long
 
 "Then why are we up here?"
 
-Raising him until his heels found the glass again, she handled him the exact way she had handled the containment field for four weeks. Patience, and no warmth. 
+Raising him until his heels found the glass again, she handled him the exact way she had handled the containment field for two weeks. Patience, and no warmth. 
 
 "You built me a cage and buried it in the ground," Parity said. "No one could see what you had made." The frost crept up his lapels, reaching for his jaw. "I prefer to be seen."
 

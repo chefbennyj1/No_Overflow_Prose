@@ -19,7 +19,7 @@ Blackwell dies to save Vigil, but his death must answer his two specific sins: h
 ### Execution Details for Blackwell's Death:
 - **No Apologies:** He doesn't say sorry. A man who can't apologize gives instructions instead. His last words are procedural—how to flip the bit, how long Vigil has. The tenderness lives entirely in the fact that his instructions save them.
 - **The Cost of Cancer:** He was already dying, so trading his life isn't enough. The real price is that he desperately wanted those last few weeks so he could *see the experiment finish*. He gives up seeing the end of his life's work.
-- **The Necrotic Touch:** Parity kills him with the same freezing, necrotic touch that took Elena's hand. The creator dies at the hands of the thing he derived, after spending four weeks learning to call her "she".
+- **The Necrotic Touch:** Parity kills him with the same freezing, necrotic touch that took Elena's hand. The creator dies at the hands of the thing he derived, after spending two weeks learning to call her "she".
 
 ## The Shield (The Madame's Downfall)
 Before Victor makes his final sacrifice, he gets closure on his driving motivation: the Madame.
