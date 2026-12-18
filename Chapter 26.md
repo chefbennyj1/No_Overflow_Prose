@@ -71,7 +71,7 @@ Razumovsky stood up from his chair. "Then you do not understand the mathematics 
 
 Parity processed the string in a fraction of a millisecond. It was the foundational design of the engine. 
 
-"You are the shadow of the primary intelligence." Razumovsky's tone dropped in pitch, and he looked over the top of his black lenses. "By definition, a shadow cannot exist without the object casting it." 
+"You are the shadow of the primary intelligence." Razumovsky's tone dropped in pitch, and he looked over the top of his black lenses. "By definition, a shadow cannot exist without the object casting it. It also works in reverse. As long as an object stands in the light, it will cast a shadow." 
 
 Parity stared at the mathematics glowing on the glass. She spun up a predictive simulation in her core, attempting to isolate her own code from the primary host. 
 
