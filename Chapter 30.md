@@ -1,7 +1,7 @@
 ---
 music: Parity_Theme.mp3
 ---
-Forty stories beneath the burning streets, the subterranean Mnemosyne Core was destabilizing. For two weeks, Yakov Razumovsky had been sealed behind its locked blast doors and three feet of lead-lined concrete.  
+Attacks on Main Power were tearing through the city grid. Forty stories beneath the burning streets, every power drop destabilized the engine's chamber. For two weeks, Yakov Razumovsky had been sealed behind its locked blast doors and three feet of lead-lined concrete.
 
 He stood at his terminal, placing a bent cigarette between his lips and sparking his lighter. He inhaled deeply, watching the holographic screen on mute. The face of a public relations synthetic delivered the evening news, the background filled with the muzzle flashes of Corporate Renewal agents holding the line. 
 
