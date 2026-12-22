@@ -205,7 +205,7 @@ Vigil stopped the ambulance in the middle of the empty street and went still.
 
 Harper shoved the rear doors open. Cold air rushed in. She stepped down into the snow, and Rin dropped down after her. They stopped in the middle of the street.
 
-"Look at the glass on the upper floors," Harper whispered. "There's frost on it."
+"Look at the glass on the upper floors," Harper whispered. "They're frozen."
 
 Inside, Imani unbuckled the strap across her chest. "Help me up."
 
