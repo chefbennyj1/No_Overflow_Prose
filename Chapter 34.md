@@ -217,7 +217,7 @@ The fog stood around them in a ragged wall, blocks away on every side. Inside it
 
 In the middle of it, the Mnemosyne tower rose out of the snow. The edges of the building looked doubled, offset by a hand's width. It was gravitational lensing. The engine was warping the physical space around it.
 
-Down here, the street was still in shadow. Eighty stories up, the sun had reached the top of the tower.
+The street was still in shadow. Eighty stories up, the sun had reached the top of the tower.
 
 Suspended high above the very apex of the needle, a shape held its position in the morning air.
 
