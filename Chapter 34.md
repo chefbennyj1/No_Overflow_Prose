@@ -213,7 +213,7 @@ Iris got an arm under her shoulders and eased her down from the bumper.
 
 Imani looked for a long time.
 
-"Yakov," she breathed.
+"Yakov," she said.
 
 Her synthetic hand gripped Iris's sleeve, the carbon-fiber joints clicking in a frantic rhythm.
 
