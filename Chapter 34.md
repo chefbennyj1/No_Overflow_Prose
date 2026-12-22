@@ -125,7 +125,7 @@ Iris knew that name. Detective Victor Graves, the man in the trench coat who had
 
 Iris pushed her glasses up her nose and leaned her head back against the cold cabinet until she dozed off.
 
-A little after five, a grinding noise woke her.
+A grinding noise woke her.
 
 It was coming from under Imani's blanket. Imani was awake, pulling at her right wrist with her left hand. Her synthetic fingers had locked around the rail of the stretcher and wouldn't open.
 
