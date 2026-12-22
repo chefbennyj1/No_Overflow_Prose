@@ -186,7 +186,7 @@ Imani looked at Vigil. "Neither can I."
 
 Iris knew the building. There was only one way into the lab: the executive lift, down from the atrium. The atrium ran forty floors down into Oshima, and its lowest doors opened onto the street at the foot of the tower.
 
-On the dashboard, the clock flickered from 06:12 to 06:09.
+On the dashboard, the clock flickered and the time fluctuated.
 
 Iris did the math in her head. The engine was growing because nothing was inside it to keep it in balance anymore. It wouldn't stop until something went back in.
 
