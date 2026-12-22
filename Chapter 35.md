@@ -121,7 +121,7 @@ Victor turned to the Madame and waited for her face to change.
 
 It didn't. She drew on the cigarette and let the smoke out. Then she walked out to the front of the plaza alone.
 
-The crowd turned to watch her go, and saw what stood assembled at her back. People stumbled back between the statues.
+The crowd turned to watch her, and saw the army that stood assembled at her back. People stumbled back between the statues.
 
 On the steps, the Renewal rifles took aim. The whole line turned to face the army.
 
