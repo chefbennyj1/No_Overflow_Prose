@@ -145,13 +145,9 @@ The hands were identical. The same black carbon-fiber plating, the same joints. 
 
 Imani closed it. The fingers snapped shut too hard.
 
-"Less."
+"Try again."
 
 Imani tried again, slower. The fingers closed.
-
-"Open."
-
-They opened.
 
 Imani opened and closed the hand on her own. She couldn't stop looking at it.
 
