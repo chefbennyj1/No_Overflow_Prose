@@ -227,7 +227,7 @@ Suspended high above the very apex of the needle, a shape held its position in t
 
 It was too far away to make out, but it didn't drift in the wind. It didn't move at all.
 
-One of its arms was outstretched. From its grip, a man dangled over the drop, his lab coat whipping around his legs in a wind that never reached the street.
+One of its arms was outstretched. From its grip, a man dangled over the drop, his lab coat whipping around his legs in a turbulent wind.
 
 "Parity," Vigil said from the driver's seat. Her dual tones were flat. "She has broken the cage."
 
