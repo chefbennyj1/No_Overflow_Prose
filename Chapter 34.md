@@ -91,7 +91,7 @@ Harper's free hand went to her collarbone. Her fingers rested on the scar there.
 
 The ambulance turned again.
 
-Harper lowered her hand. She folded the ticket and zipped it back inside her jacket.
+Harper folded the ticket and zipped it back inside her jacket.
 
 Rin climbed through the cab opening into the passenger seat of the ambulance. Outside, a pharmacy they passed was on fire. The synthetic kept its eyes on the road.
 
