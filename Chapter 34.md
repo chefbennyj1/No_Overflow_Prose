@@ -181,7 +181,7 @@ Imani's fingers closed and opened.
 
 "It can only be done at the boundary," Vigil said. "From inside the lab."
 
-"Then that's where we're going."
+"Then that's where we're going." The certainty in Imani's voice had returned.
 
 "I cannot see the end of it."
 
