@@ -107,7 +107,7 @@ Rin waited.
 
 "I see where people go," the synthetic said. "Where you go. Where Harper goes. The doctor. The analyst." It did not turn its head. "I see where each of you ends."
 
-Iris's breath caught.
+The synthetic paused.
 
 "Not him," it said. "There are two people in this city I cannot see. The detective is one. Doctor Razumovsky is the other. With them, there is nothing to read. I can only ask."
 
